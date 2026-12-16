@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp" android:layout_height="wrap_content"
+    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+    android:padding="2dp">
+    <TextView android:id="@+id/forecast_day" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Пн" android:textColor="#B9C4CE" android:textSize="10sp"/>
+    <TextView android:id="@+id/forecast_icon" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="☀" android:textColor="#FFFFFF" android:textSize="18sp"/>
+    <TextView android:id="@+id/forecast_temp" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="+4°" android:textColor="#FFFFFF" android:textSize="11sp"/>
+</LinearLayout>
