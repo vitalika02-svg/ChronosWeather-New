@@ -51,7 +51,7 @@ class ClockWeatherWidget : AppWidgetProvider() {
             views.setTextViewText(R.id.feels, "Ощущается: " + p.getString("feels", "--°"))
             views.setTextViewText(R.id.wind, "Ветер: " + p.getString("wind", "--"))
             views.setTextViewText(R.id.alarm, p.getString("next_alarm", "◷  Будильник — нажмите «＋ Будильник»"))
-            val forecast = p.getString("forecast", "Ожидается обновление прогноза")
+            val forecast = p.getString("forecast", "Ожидается обновление прогноза") ?: "Ожидается обновление прогноза"
             views.removeAllViews(R.id.forecast)
             val rows = forecast.split("|")
             rows.take(5).forEach { row ->

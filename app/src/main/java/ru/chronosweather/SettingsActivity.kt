@@ -27,7 +27,7 @@ class SettingsActivity : Activity() {
         val title = TextView(this).apply { text = "Chronos Weather"; textSize = 24f; setTextColor(-1) }
         val hint = TextView(this).apply { text = "Настройки погоды"; setTextColor(0xFFCCD5DE.toInt()); setPadding(0, 12, 0, 12) }
         val city = EditText(this).apply {
-            hint = "Город, например Кунгур"
+            this.hint = "Город, например Кунгур"
             setText(p.getString("city_name", "Кунгур"))
             setTextColor(-1); setHintTextColor(0xFF9EABB8.toInt())
         }
